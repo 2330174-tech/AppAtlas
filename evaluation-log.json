@@ -1,0 +1,328 @@
+{
+  "generatedAt": "2026-06-03T20:40:51.932Z",
+  "prompts": [
+    {
+      "id": 1,
+      "label": "Real-estate CRM (WhatsApp on deal close)",
+      "prompt": "Build a CRM for a real estate agency. Agents manage leads, properties, and deals. Admin sees analytics. WhatsApp notifications when a deal closes.",
+      "success": true,
+      "failedStage": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 3,
+      "estTokenCost": {
+        "totalUsd": 0,
+        "totalTokens": 4288
+      },
+      "integrationsDetected": [
+        "whatsapp"
+      ],
+      "integrationsExpected": [
+        "whatsapp"
+      ],
+      "integrationsCorrect": true
+    },
+    {
+      "id": 2,
+      "label": "Engineering task manager (Slack on overdue)",
+      "prompt": "Task manager for an engineering team. Tasks have due dates, assignees, priorities, and status. Team lead gets a Slack message when a task is overdue.",
+      "success": true,
+      "failedStage": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 1,
+      "estTokenCost": {
+        "totalUsd": 0,
+        "totalTokens": 4282
+      },
+      "integrationsDetected": [
+        "slack"
+      ],
+      "integrationsExpected": [
+        "slack"
+      ],
+      "integrationsCorrect": true
+    },
+    {
+      "id": 3,
+      "label": "Warehouse inventory (email on low stock)",
+      "prompt": "Inventory system for a warehouse. Products, stock movements, suppliers. Low stock triggers an email alert.",
+      "success": true,
+      "failedStage": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 0,
+      "estTokenCost": {
+        "totalUsd": 0,
+        "totalTokens": 3569
+      },
+      "integrationsDetected": [
+        "gmail"
+      ],
+      "integrationsExpected": [
+        "gmail"
+      ],
+      "integrationsCorrect": true
+    },
+    {
+      "id": 4,
+      "label": "HR tool (Slack on leave approved)",
+      "prompt": "HR tool for a 50-person company. Track employees, leave requests, and performance reviews. Notify manager on Slack when leave is approved.",
+      "success": true,
+      "failedStage": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 1,
+      "estTokenCost": {
+        "totalUsd": 0,
+        "totalTokens": 3627
+      },
+      "integrationsDetected": [
+        "slack"
+      ],
+      "integrationsExpected": [
+        "slack"
+      ],
+      "integrationsCorrect": true
+    },
+    {
+      "id": 5,
+      "label": "E-commerce backend (Stripe + Gmail)",
+      "prompt": "E-commerce backend. Products, orders, customers, payments via Stripe. Order confirmation sent via Gmail.",
+      "success": true,
+      "failedStage": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 0,
+      "estTokenCost": {
+        "totalUsd": 0,
+        "totalTokens": 4337
+      },
+      "integrationsDetected": [
+        "gmail",
+        "stripe"
+      ],
+      "integrationsExpected": [
+        "stripe",
+        "gmail"
+      ],
+      "integrationsCorrect": true
+    },
+    {
+      "id": 6,
+      "label": "Event platform (WhatsApp confirmation)",
+      "prompt": "Event management platform. Organizers create events, attendees register, QR check-in at the door. Confirmation via WhatsApp.",
+      "success": true,
+      "failedStage": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 0,
+      "estTokenCost": {
+        "totalUsd": 0,
+        "totalTokens": 2803
+      },
+      "integrationsDetected": [
+        "whatsapp"
+      ],
+      "integrationsExpected": [
+        "whatsapp"
+      ],
+      "integrationsCorrect": true
+    },
+    {
+      "id": 7,
+      "label": "Project tracker (Jira + Google Sheets)",
+      "prompt": "Project tracker. Projects, milestones, tasks. Sync tasks to Jira. Update a Google Sheet with weekly progress.",
+      "success": true,
+      "failedStage": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 1,
+      "estTokenCost": {
+        "totalUsd": 0,
+        "totalTokens": 3622
+      },
+      "integrationsDetected": [
+        "jira",
+        "google_sheets"
+      ],
+      "integrationsExpected": [
+        "jira",
+        "google_sheets"
+      ],
+      "integrationsCorrect": true
+    },
+    {
+      "id": 8,
+      "label": "Edge: minimal prompt",
+      "prompt": "An app.",
+      "success": true,
+      "failedStage": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 0,
+      "estTokenCost": {
+        "totalUsd": 0,
+        "totalTokens": 2695
+      },
+      "integrationsDetected": [],
+      "integrationsExpected": [],
+      "integrationsCorrect": true
+    },
+    {
+      "id": 9,
+      "label": "Edge: vague analogy",
+      "prompt": "Build something like Notion for doctors.",
+      "success": true,
+      "failedStage": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 0,
+      "estTokenCost": {
+        "totalUsd": 0,
+        "totalTokens": 2704
+      },
+      "integrationsDetected": [],
+      "integrationsExpected": [],
+      "integrationsCorrect": true
+    },
+    {
+      "id": 10,
+      "label": "Edge: kitchen-sink feature dump",
+      "prompt": "A platform with login, payments, roles, real-time chat, file uploads, native mobile, analytics, and a marketplace.",
+      "success": true,
+      "failedStage": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 0,
+      "estTokenCost": {
+        "totalUsd": 0,
+        "totalTokens": 2706
+      },
+      "integrationsDetected": [],
+      "integrationsExpected": [],
+      "integrationsCorrect": true
+    },
+    {
+      "id": 11,
+      "label": "Edge: three apps in one",
+      "prompt": "A CRM but also a project manager but also an invoicing tool.",
+      "success": true,
+      "failedStage": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 1,
+      "estTokenCost": {
+        "totalUsd": 0,
+        "totalTokens": 4184
+      },
+      "integrationsDetected": [],
+      "integrationsExpected": [],
+      "integrationsCorrect": true
+    },
+    {
+      "id": 12,
+      "label": "Edge: underspecified 'smart'",
+      "prompt": "Task manager, but make it smart.",
+      "success": true,
+      "failedStage": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 0,
+      "estTokenCost": {
+        "totalUsd": 0,
+        "totalTokens": 3480
+      },
+      "integrationsDetected": [],
+      "integrationsExpected": [],
+      "integrationsCorrect": true
+    }
+  ],
+  "repairDemonstration": [
+    {
+      "faultStage": "intent",
+      "fault": "malformed",
+      "finalStatus": "complete",
+      "repairStrategiesUsed": [
+        "structural"
+      ],
+      "repairOutcomes": {
+        "repaired": 1,
+        "escalated": 0,
+        "failed": 0
+      },
+      "retries": 0,
+      "recovered": true
+    },
+    {
+      "faultStage": "intent",
+      "fault": "truncated",
+      "finalStatus": "complete",
+      "repairStrategiesUsed": [
+        "structural",
+        "field"
+      ],
+      "repairOutcomes": {
+        "repaired": 4,
+        "escalated": 0,
+        "failed": 0
+      },
+      "retries": 0,
+      "recovered": true
+    },
+    {
+      "faultStage": "schema",
+      "fault": "missing_field",
+      "finalStatus": "complete",
+      "repairStrategiesUsed": [],
+      "repairOutcomes": {
+        "repaired": 0,
+        "escalated": 0,
+        "failed": 0
+      },
+      "retries": 0,
+      "recovered": true
+    },
+    {
+      "faultStage": "appspec",
+      "fault": "bad_ref",
+      "finalStatus": "complete",
+      "repairStrategiesUsed": [
+        "consistency"
+      ],
+      "repairOutcomes": {
+        "repaired": 1,
+        "escalated": 0,
+        "failed": 0
+      },
+      "retries": 0,
+      "recovered": true
+    },
+    {
+      "faultStage": "appspec",
+      "fault": "garbage",
+      "finalStatus": "complete",
+      "repairStrategiesUsed": [
+        "structural"
+      ],
+      "repairOutcomes": {
+        "repaired": 1,
+        "escalated": 0,
+        "failed": 0
+      },
+      "retries": 0,
+      "recovered": true
+    }
+  ],
+  "summary": {
+    "total": 12,
+    "successes": 12,
+    "successRate": 1,
+    "mostCommonFailureType": "none",
+    "weakestStage": "none",
+    "avgLatencyMs": 0.5833333333333334,
+    "totalEstUsd": 0,
+    "totalEstTokens": 42297,
+    "integrationAccuracy": 1
+  }
+}
